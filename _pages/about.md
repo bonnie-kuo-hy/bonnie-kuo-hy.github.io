@@ -24,6 +24,11 @@ Beyond Research
 ------
 Outside the lab, I draw and make little animations. You can find my art on [Pixiv](https://www.pixiv.net/users/126679254) and my GIF stickers on [GIPHY](https://giphy.com/channel/Bonnie_Nui).
 
+Contact
+------
+- School: [r15922013@csie.ntu.edu.tw](mailto:r15922013@csie.ntu.edu.tw)
+- Personal: [bonnie.h.y.kuo@gmail.com](mailto:bonnie.h.y.kuo@gmail.com)
+
 News
 ------
 - **Dec 2026** — Launched my personal website.
