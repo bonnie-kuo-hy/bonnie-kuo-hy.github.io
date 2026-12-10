@@ -17,6 +17,8 @@ I created the campaign's main visual and banner, and also made a personal donati
 
 With support from people across 6 regions, the campaign raised R13,800 (approximately NT$27,000) and helped adopt and name 23 African penguins. Each penguin came with its own adoption certificate and a little letter, including one named after Tomori herself! 💙
 
+![Adoption certificate for the penguin named Tomori](/images/posts/tomori-adoption-certificate.jpg){: style="max-width: 420px; width: 100%;"}
+
 As a computer science student, I don't always get to use my creative side. Being able to contribute my illustrations to something I care about was a really rewarding experience.
 
 A big thank-you to the organizers and everyone who supported the project!
