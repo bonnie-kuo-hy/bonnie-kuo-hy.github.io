@@ -13,6 +13,8 @@ Since Tomori loves penguins, the organizers decided to support [SANCCOB](https:/
 
 I created the campaign's main visual and banner, and also made a personal donation.
 
+![Main visual for the Tomori birthday penguin adoption project](/images/posts/tomori-penguin-main-visual.jpg){: style="max-width: 480px; width: 100%;"}
+
 With support from people across 6 regions, the campaign raised R13,800 (approximately NT$27,000) and helped adopt and name 23 African penguins. Each penguin came with its own adoption certificate and a little letter, including one named after Tomori herself! 💙
 
 As a computer science student, I don't always get to use my creative side. Being able to contribute my illustrations to something I care about was a really rewarding experience.
