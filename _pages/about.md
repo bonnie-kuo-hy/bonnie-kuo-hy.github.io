@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-> *I just want the world to be a beautiful place.*
+> *I want the world to be a beautiful place.*
 
 Hi! I'm Hsin-Yuan Kuo, a first-year master's student in the Department of Computer Science and Information Engineering at [National Taiwan University](https://www.ntu.edu.tw/). I'm a member of the [System Security Lab (SSLab)](https://sslab.csie.ntu.edu.tw/), advised by Prof. Shih-Wei Li. I'm currently working with my advisor and labmates on **agentic system security**: understanding and defending against the security risks of AI agent systems.
 
