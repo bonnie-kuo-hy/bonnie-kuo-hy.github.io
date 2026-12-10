@@ -24,6 +24,13 @@ Beyond Research
 ------
 Outside the lab, I draw and make little animations. You can find my art on [Pixiv](https://www.pixiv.net/users/126679254) and my GIF stickers on [GIPHY](https://giphy.com/channel/Bonnie_Nui).
 
+I'm always hunting for good stories and lovable characters. A few favorites:
+
+- **Series:** *JoJo's Bizarre Adventure*, *Pokémon*, *Adventure Time*, *Chiikawa*
+- **Favorite characters:** Monomi, Gyro Zeppeli, Tomori Takamatsu
+- **Band I support:** Mugendai Mewtype
+- **Guilty pleasure:** watching horror game streams (from a safe distance 👀)
+
 Contact
 ------
 - School: [r15922013@csie.ntu.edu.tw](mailto:r15922013@csie.ntu.edu.tw)
