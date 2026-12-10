@@ -9,7 +9,9 @@ redirect_from:
 
 > *I just want the world to be a beautiful place.*
 
-Hi! I am a master's student in the Department of Computer Science and Information Engineering at [National Taiwan University](https://www.ntu.edu.tw/), working in the [System Security Lab (SSLab)](https://sslab.csie.ntu.edu.tw/). I am interested in how security research can serve society, from protecting the public against information manipulation to safeguarding critical systems and the natural environment.
+Hi! I'm Hsin-Yuan Kuo, a first-year master's student in the Department of Computer Science and Information Engineering at [National Taiwan University](https://www.ntu.edu.tw/). I'm a member of the [System Security Lab (SSLab)](https://sslab.csie.ntu.edu.tw/), advised by Prof. Shih-Wei Li.
+
+I'm interested in how security research can serve society, from protecting people against information manipulation to safeguarding critical systems and the natural environment.
 
 Research Interests
 ------

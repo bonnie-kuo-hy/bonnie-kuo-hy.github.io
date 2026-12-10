@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name"
+title                    : "Hsin-Yuan Kuo"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Personal academic website"   # Update this with a general description of your site, this is the default if not overridden by a page
+name                     : &name "Hsin-Yuan Kuo"
+description              : &description "Hsin-Yuan Kuo's personal academic website"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://bonnie-kuo-hy.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,7 +24,7 @@ repository               : "bonnie-kuo-hy/bonnie-kuo-hy.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Your Name"
+  name             : "Hsin-Yuan Kuo"
   pronouns         : # example: "she/her"  
   bio              : "M.S. Student, CSIE, National Taiwan University"
   location         : "Taipei, Taiwan"
