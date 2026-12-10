@@ -5,9 +5,10 @@ tags:
   - illustration
   - volunteering
   - conservation
+excerpt: 'I volunteered as the illustrator for a fan-led fundraiser supporting SANCCOB, which helped adopt and name 23 endangered African penguins.'
 ---
 
-🐧 I recently had the chance to volunteer as an illustrator for a fan-led birthday project celebrating Tomori on November 22.
+🐧 I recently volunteered as the illustrator for a fan-led fundraiser supporting SANCCOB and African penguin conservation, organized as a birthday project celebrating Tomori on November 22.
 
 Since Tomori loves penguins, the organizers decided to support [SANCCOB](https://sanccob.co.za/), a South African seabird rescue organization, through a fundraiser to help protect African penguins.
 
