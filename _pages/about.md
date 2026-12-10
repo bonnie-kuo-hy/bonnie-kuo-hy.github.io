@@ -1,0 +1,27 @@
+---
+permalink: /
+title: "About"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+> *I just want the world to be a beautiful place.*
+
+Hi! I am a master's student in the Department of Computer Science and Information Engineering at [National Taiwan University](https://www.ntu.edu.tw/), working in the [System Security Lab (SSLab)](https://sslab.csie.ntu.edu.tw/). I am interested in how security research can serve society, from protecting the public against information manipulation to safeguarding critical systems and the natural environment.
+
+Research Interests
+------
+- **Security for social good**
+- **Information operations & disinformation detection**: identifying coordinated influence campaigns and foreign infiltration online
+- **Critical infrastructure & national cyber defense**
+- **Technology for ecological conservation**
+
+Beyond Research
+------
+Outside the lab, I draw and make little animations. You can find my art on [Pixiv](https://www.pixiv.net/users/126679254) and my GIF stickers on [GIPHY](https://giphy.com/channel/Bonnie_Nui).
+
+News
+------
+- **Dec 2026** — Launched my personal website.
